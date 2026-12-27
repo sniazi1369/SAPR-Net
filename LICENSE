@@ -1,0 +1,75 @@
+SAPR-Net Research and Education License 1.0
+
+Copyright © 2026 Saeed Mohammadnejad Niazi and Mahdi Hasanlou.
+All rights reserved except as expressly granted below.
+
+1. Scope
+
+This license covers the authors' original contributions to SAPR-Net, including
+the inference code, pretrained parameters, documentation, tests, synthetic
+examples, and original selection, arrangement and presentation of example
+materials, to the extent that the authors hold the relevant rights. The
+authors retain their rights in these materials. No ownership is transferred.
+
+This license does not restrict underlying third-party data, independently
+available facts, software dependencies or material in the public domain.
+Those materials remain subject to their own terms. See NOTICE.md.
+
+2. Permitted uses
+
+The authors grant each recipient a worldwide, royalty-free, non-exclusive,
+non-transferable license to download, retain, run, study and privately modify
+the covered materials for noncommercial research, peer review, evaluation,
+teaching and learning. You may make necessary working and backup copies, use
+the pretrained weights on your own data, and compare or fine-tune the model
+privately for these purposes. Each team member may obtain a copy directly
+from the authors' repository under these terms.
+
+Noncommercial use means use that is not primarily intended for or directed
+toward commercial advantage or monetary compensation. Normal academic
+publication, including in a subscription journal, is permitted. You may
+publish research conclusions, metrics, maps, figures and DEMs generated in a
+permitted project, including in a thesis or supplementary material, with
+the credits in section 3 and subject to rights in the input data. You may
+reproduce limited illustrative excerpts of the documentation or figures
+for those publications and classes. The authors claim no ownership of
+your original inputs or independently created results merely because you
+used SAPR-Net.
+
+3. Credit and integrity
+
+Keep copyright, license and data source notices with copies. Identify any
+material modifications and do not present a modified implementation as an
+official release. When publishing or presenting work based on the covered
+materials, credit both authors, name SAPR-Net, identify the software version
+and cite the release using CITATION.cff or an equivalent scholarly reference.
+Credit the data sources you actually use. Where relevant, cite the associated
+paper once it is published. Do not imply endorsement by the authors, their
+institutions or any data provider.
+
+4. Separate permission
+
+Obtain prior written permission from the relevant rights holders for any
+use outside this grant, including commercial use, sale, paid consulting,
+commercial hosted inference, sublicensing, or redistribution of the covered
+materials or modified copies. This includes publishing or mirroring model
+weights, converted checkpoints and fine-tuned weights that incorporate the
+supplied parameters. You may share a link to the original repository.
+
+Nothing in this license limits rights granted independently by applicable
+law or by the hosting platform's terms, including GitHub's rights to host
+public content and users' rights to view and fork it within GitHub.
+No patent or trademark license is granted. Requests for additional rights
+may be addressed to the authors via the original repository.
+
+5. Warranty, liability and termination
+
+The materials are provided as is, without warranties of accuracy, fitness
+for a particular purpose, merchantability or non-infringement. Users must
+assess their suitability and validate outputs for their intended application.
+To the extent permitted by law, the authors are not liable for loss or damage
+arising from use of the materials. Nothing here excludes non-waivable rights.
+
+The permissions granted here end upon breach. If you cure the breach within
+30 days of becoming aware of it, these permissions are reinstated. Otherwise,
+stop using the covered materials unless the authors provide written permission.

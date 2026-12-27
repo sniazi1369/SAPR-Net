@@ -1,0 +1,28 @@
+{
+  "linear_sigma0": [
+    {
+      "name": "VV_INTENSITY",
+      "source_unit": "linear_sigma0",
+      "p01": 0.009963990170508624,
+      "p99": 0.9384612387418735,
+      "mean_after_clip": 0.09877041887526936,
+      "std_after_clip": 0.13618085547570108
+    },
+    {
+      "name": "VH_INTENSITY",
+      "source_unit": "linear_sigma0",
+      "p01": 0.0017621477402281016,
+      "p99": 0.14727165624499103,
+      "mean_after_clip": 0.017594376381383198,
+      "std_after_clip": 0.02235791451545887
+    }
+  ],
+  "dem_mean_m": 2024.503810554576,
+  "dem_std_m": 526.9302120489534,
+  "epoch": 46,
+  "checkpoint_sha256": "abd099108c2a928062cbd94ae484891140db0dd832f1f12ae3d7f00b5c96b8d2",
+  "weights_sha256": "2e25f4c7ffe68d6496b0211f014a2471d87d93a4856f319039f8a64dc6c65702",
+  "model_copyright": "Copyright © 2026 Saeed Mohammadnejad Niazi and Mahdi Hasanlou.",
+  "model_license": "SAPR-Net Research and Education License 1.0",
+  "model_version": "1.0.0"
+}

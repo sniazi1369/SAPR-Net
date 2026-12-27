@@ -1,0 +1,5 @@
+* -text
+*.bat text eol=crlf
+*.tif binary
+*.png binary
+*.safetensors binary

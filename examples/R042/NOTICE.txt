@@ -1,0 +1,9 @@
+SAPR-Net | R042 | Study example
+Contains modified Copernicus Sentinel data (2025–2026).
+Sentinel-1 acquisition period reported by the authors, 2025 through September 2026.
+Sparse heights from NASA/NGA SRTM. The original source terms remain applicable.
+The radar file contains processed VV and VH. The CSV contains 1,000 regional
+observations. The expected core is an earlier model prediction.
+Copyright © 2026 Saeed Mohammadnejad Niazi and Mahdi Hasanlou.
+All rights reserved in original contributions except as granted by LICENSE.
+See NOTICE.md in the repository root for credits and third-party rights.

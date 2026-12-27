@@ -1,0 +1,19 @@
+# Copyright © 2026 Saeed Mohammadnejad Niazi and Mahdi Hasanlou.
+# See LICENSE and NOTICE.md.
+cff-version: 1.2.0
+message: "Please cite this release of SAPR-Net and credit the data sources you use."
+title: "SAPR-Net: Pretrained Inference for Mountainous DEM Reconstruction"
+type: software
+authors:
+  - family-names: "Mohammadnejad Niazi"
+    given-names: "Saeed"
+  - family-names: "Hasanlou"
+    given-names: "Mahdi"
+version: "1.0.0"
+keywords:
+  - digital elevation model
+  - Sentinel-1
+  - SRTM
+  - residual learning
+  - sparse observations
+abstract: "Inference code and pretrained weights for reconstructing elevation from Sentinel-1 backscatter and sparse elevation observations on a 10 m grid."
