@@ -1,5 +1,7 @@
 # SAPR-Net
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25696632.svg)](https://doi.org/10.5281/zenodo.25696632)
+
 **Saeed Mohammadnejad Niazi and Mahdi Hasanlou**  
 [Research license](LICENSE) · [Citation](CITATION.cff) · [Data credits](NOTICE.md) · [Windows guide](WINDOWS.md)
 
